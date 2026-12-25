@@ -11,7 +11,7 @@ Se distribuye únicamente un **parche xdelta**. Necesitas tu propia copia del ju
 
 ## Estado
 
-**v1.1 — en revisión.** Todo el texto extraído está traducido y revisado, pero no se ha
+**v1.2 — en revisión.** Todo el texto extraído está traducido y revisado, pero no se ha
 completado una partida de principio a fin ni existe revisión humana independiente.
 La traducción y su revisión están asistidas por IA.
 
@@ -29,7 +29,7 @@ La traducción y su revisión están asistidas por IA.
 ## Cómo aplicar el parche
 
 1. Usa la ISO japonesa **NPJH-50459** que coincida con las huellas de abajo.
-2. Aplica `7th.Dragon.2020.ES.v1.1.xdelta` con Delta Patcher, xdeltaUI o xdelta3.
+2. Aplica `7th.Dragon.2020.ES.v1.2.xdelta` con Delta Patcher, xdeltaUI o xdelta3.
 3. Comprueba el tamaño y MD5 del resultado. El parche se aplica sobre el original japonés,
    no sobre otro parche.
 4. Abre la ISO resultante en PPSSPP o en tu equipo compatible. Solo se ha probado en PPSSPP;
@@ -39,15 +39,15 @@ La traducción y su revisión están asistidas por IA.
 
 ```sh
 xdelta3 -d -s "7th Dragon 2020 (Japan).iso" \
-  7th.Dragon.2020.ES.v1.1.xdelta "7th Dragon 2020 (Castellano).iso"
+  7th.Dragon.2020.ES.v1.2.xdelta "7th Dragon 2020 (Castellano).iso"
 ```
 
 | Archivo | Tamaño en bytes | MD5 |
 |---|---:|---|
 | ISO japonesa original | 1.125.482.496 | `507131c25d65a6c0a028deb94b1cff44` |
-| ISO resultante v1.1 | 1.125.482.496 | `03ecdd0fa4aaab26d7f8d06c323cdecd` |
+| ISO resultante v1.2 | 1.125.482.496 | `94f73231ab9e65462cdf28686018c59f` |
 
-SHA-256 de la ISO resultante: `e0d934d2915196ee86d7c6a137d8951dca13222198f8ace0f93eac02a88dfc4f`.
+SHA-256 de la ISO resultante: `110c8a6aa7626eef79382a66ba6d6fd65022c9b1fb783dda76afccf6765c6254`.
 
 ## Comprobaciones
 
@@ -98,6 +98,15 @@ captura o partida guardada propia en una incidencia de GitHub o en la ficha del 
 
 ## Cambios
 
+### v1.2
+
+- Se abrevian 33 placas de zona y 13 nombres del mapa para facilitar la lectura.
+- Los siete avisos al eliminar todos los dragones y los siete de apertura de rutas vuelven a ocupar una sola línea.
+
+La traducción se hizo directamente desde la ISO japonesa con herramientas propias. La biblioteca rcheevos identifica la edición original y la traducción 1.0 con 7e7c92d47edb58c7d16f672230231590. Las versiones 1.1 y 1.2 dan f980abb87da20189c9f2396ecad510ef tras modificar el teclado. No se ha comprobado el reconocimiento en línea de RetroAchievements.
+
+Falta comprobar el aviso en una zona recién despejada y probar en PSP física.
+
 ### v1.1
 
 La versión 1.1 permite escribir nombres con letras latinas. Para continuar una partida anterior, carga el guardado de la tarjeta de memoria desde **LOAD GAME**. Evita los estados rápidos de la versión anterior, que conservan el código antiguo.
@@ -121,4 +130,4 @@ Proyecto de aficionados, sin afiliación con los titulares de 7th Dragon ni del 
 El juego, sus personajes, gráficos, música y marcas pertenecen a sus respectivos titulares.
 Este repositorio no contiene la ISO ni herramientas que incluyan el texto del juego.
 
-SHA-256 del parche v1.1: `39419f8ba98d6cda42e538e176634127a17a64beb1b5928e35e3b5d1bc0ee8ad`.
+SHA-256 del parche v1.2: `39419f8ba98d6cda42e538e176634127a17a64beb1b5928e35e3b5d1bc0ee8ad`.
